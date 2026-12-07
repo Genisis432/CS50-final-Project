@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><h1>Sorting Algorithm</h1></header>
+    <main>
+      <div class="container">
+        <div class="display_box">
+          <p id="sort-heading"></p>
+          <svg id="svg-cont" width="10%">
+            <rect
+              width="100%"
+              height="100%"
+              fill="black"
+              stroke=""
+              stroke-width="2"
+            />
+
+            <line
+              x1="5%"
+              y1="10%"
+              x2="5%"
+              y2="90%"
+              stroke="blue"
+              stroke-width="2"
+              id="y-axis"
+            />
+            <line
+              x1="5%"
+              y1="90%"
+              x2="95%"
+              y2="90%"
+              stroke="blue"
+              stroke-width="1"
+              id="x-axis"
+            />
+
+            <g id="rect-cont"></g>
+          </svg>
+          <div id="display-info">
+            <div id="comparisons">
+              <p>Comaprisons</p>
+              <p id="comp-value">0</p>
+            </div>
+            <div id="swaps">
+              <p>Swaps</p>
+              <p id="swap-value">0</p>
+            </div>
+            <div id="status">
+              <p>Status</p>
+              <p id="status-value">Not started</p>
+            </div>
+          </div>
+        </div>
+        <!-- <div
+          class="resize-handle"
+          id="resize-handle"
+          role="separator"
+          aria-orientation="vertical"
+          aria-label="Resize controls panel"
+          tabindex="0"
+        ></div> -->
+        <div class="controls_box">
+          <h2>Sorting Aligorithms</h2>
+          <form id="controlForm">
+            <div class="btn-cont" id="sort-btn-cont">
+              <button type="button" value="bubble-s" class="btn">
+                Bubble sort
+              </button>
+              <button type="button" value="select-s" class="btn">
+                Selection sort
+              </button>
+              <button type="button" value="insertion-s" class="btn">
+                Insertion sort
+              </button>
+              <button type="button" value="merge-s" class="btn">
+                Merge sort
+              </button>
+              <button type="button" value="quick-s" class="btn">
+                Quick sort
+              </button>
+              <button type="button" value="heap-s" class="btn">
+                Heap sort
+              </button>
+            </div>
+            <div id="trans-type">
+              <p>Choose transition type</p>
+              <label for="linear">Linear</label>
+              <input
+                type="radio"
+                id="linear"
+                name="timing"
+                value="linear"
+                checked
+              />
+              <label for="ease">Ease</label>
+              <input type="radio" id="ease" name="timing" value="ease" />
+              <label for="ease-in">Ease in</label>
+              <input type="radio" id="ease-in" name="timing" value="ease-in" />
+              <label for="ease-out">Ease out</label>
+              <input
+                type="radio"
+                id="ease-out"
+                name="timing"
+                value="ease-out"
+              />
+              <label for="ease-in-out">Ease in out</label>
+              <input
+                type="radio"
+                id="ease-in-out"
+                name="timing"
+                value="ease-in-out"
+              />
+            </div>
+            <div id="number-selec">
+              <label for="number">Choose how many numbers to sort</label>
+              <input
+                type="number"
+                value="10"
+                name="number"
+                id="number"
+                max="50"
+              />
+            </div>
+            <div id="range-selec">
+              <label for="range"
+                >Choose what range you want the numbers to be from
+              </label>
+              <p>Min Value</p>
+              <input
+                type="number"
+                id="min-value"
+                min="0"
+                name="min_value"
+                required
+              />
+              <p>Max Value</p>
+              <input
+                type="number"
+                name="max_value"
+                id="max-value"
+                min="0"
+                required
+              />
+            </div>
+            <div class="dura-cont">
+              <p>
+                Choose how long you want each bar transition and comparison to
+                take
+              </p>
+              <label for="time-dura">Swap duration</label>
+              <input type="number" id="time-dura" min="0" value="400" />
+            </div>
+            <p id="err-msg"></p>
+            <div class="app-btn-cont">
+              <p id="selected-sort"></p>
+              <button class="app-btn" type="submit">Begin sort</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
